@@ -142,7 +142,7 @@
     }
     .house-message strong { display: block; color: #333; margin-bottom: 4px; }
 
-    /* Shared bottom navigation, matching the Analytics wireframe. */
+    
     .bottom-nav {
       display: flex;
       justify-content: space-between;
@@ -167,7 +167,7 @@
     }
     .bottom-nav a:hover { color: #222; }
 
-    /* Keep the same wireframe style but provide more room on narrow phones. */
+   
     @media (max-width: 440px) {
       .screen { --side: 24px; --line-side: 24px; }
       .summary-card { grid-template-columns: 95px 1fr; }
@@ -242,7 +242,7 @@
 
     <nav class="bottom-nav" aria-label="Main navigation">
       <a href="EcoMate-Profile/index.html">Home</a>
-      <!-- Replace # with the corresponding file path once available. -->
+      
       <a href="#">Search</a>
       <a href="#">Food</a>
       <a href="leaderboard%20page.html" class="active" aria-current="page">Ranks</a>
@@ -252,7 +252,7 @@
   </div>
 
   <script>
-    // Frontend-only prototype. The eventual Flask/MySQL backend supplies real rankings.
+    
     const individualTab = document.getElementById("individual-tab");
     const housesTab = document.getElementById("houses-tab");
     const individualPanel = document.getElementById("individual-panel");
